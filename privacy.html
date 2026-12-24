@@ -1,1 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fanoo</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --accent: #0969da;
+      --accent-soft: #eef5ff;
+    }
 
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: #162436;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card);
+    }
+
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      line-height: 1.3;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 20px;
+    }
+
+    .highlight {
+      background: var(--accent-soft);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 0 0 24px;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 26px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-inline-start: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <p class="brand">Fanoo</p>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btn-en" class="active" type="button">English</button>
+        <button id="btn-ar" type="button">العربية</button>
+      </div>
+    </div>
+
+    <!-- English -->
+    <main id="content-en" class="card" lang="en" dir="ltr">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 24, 2026</p>
+
+      <div class="highlight">
+        Fanoo is designed to work entirely on your device. It does not collect, sell, or upload your personal data.
+      </div>
+
+      <h2>1. Data Collection</h2>
+      <ul>
+        <li>Fanoo does <strong>not</strong> collect personal data.</li>
+        <li>Fanoo does <strong>not</strong> upload your photos, videos, files, app list, or scan results.</li>
+        <li>Fanoo does <strong>not</strong> use analytics, ads SDKs, or tracking technologies.</li>
+        <li>Fanoo does <strong>not</strong> request internet access.</li>
+      </ul>
+
+      <h2>2. Data Stored on Your Device</h2>
+      <p>
+        The app stores only local settings on your device: selected language, onboarding state,
+        last scan time, protected paths, and the total storage space you have freed.
+        Cloud backup is disabled in the app configuration.
+      </p>
+
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><strong>Photos &amp; Media:</strong> used to find duplicate photos, videos, audio, and files you choose to remove (including selected media access on Android 14+ and legacy storage access on Android 12 and below).</li>
+        <li><strong>All files access (optional):</strong> used for a deeper scan of junk files, APKs, empty folders, large files, and WhatsApp media. You can use the app without it with a limited scan.</li>
+        <li><strong>Usage access (optional):</strong> used to show when each app was last used and how much cache each app occupies. Without it, those screens show less detail but still work.</li>
+        <li><strong>Installed apps / package query:</strong> used to list your installed apps so you can review their sizes and uninstall the ones you do not need. The list never leaves your device.</li>
+        <li><strong>Request delete packages:</strong> used to open the system uninstall dialog when you choose to uninstall an app.</li>
+      </ul>
+
+      <h2>4. How Deletion Works</h2>
+      <p>
+        Fanoo only deletes items you explicitly select. On modern Android versions, the system may ask
+        you to confirm the deletion. Uninstalling an app always goes through the Android system dialog.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>Questions about this privacy policy? You can reach the developer through:</p>
+      <ul>
+        <li>Telegram: <a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">t.me/mohamedabdelfattah4</a></li>
+        <li>WhatsApp Channel: <a href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y</a></li>
+        <li>Links: <a href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">linktr.ee/mohamedabdelfattah</a></li>
+      </ul>
+    </main>
+
+    <!-- Arabic -->
+    <main id="content-ar" class="card hidden" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">آخر تحديث: 24 ديسمبر 2026</p>
+
+      <div class="highlight">
+        تم تصميم تطبيق Fanoo للعمل بالكامل على جهازك. لا يقوم التطبيق بجمع بياناتك الشخصية أو بيعها أو رفعها إلى أي خادم.
+      </div>
+
+      <h2>1. جمع البيانات</h2>
+      <ul>
+        <li>لا يقوم Fanoo بجمع أي بيانات شخصية.</li>
+        <li>لا يقوم Fanoo برفع صورك أو فيديوهاتك أو ملفاتك أو قائمة تطبيقاتك أو نتائج الفحص.</li>
+        <li>لا يستخدم Fanoo أدوات تحليلات أو إعلانات أو تتبع.</li>
+        <li>لا يطلب التطبيق صلاحية الاتصال بالإنترنت.</li>
+      </ul>
+
+      <h2>2. البيانات المحفوظة على جهازك</h2>
+      <p>
+        يحفظ التطبيق الإعدادات المحلية فقط على جهازك، مثل: اللغة المختارة، حالة شاشة البداية،
+        وقت آخر فحص، المسارات المحمية، وإجمالي المساحة التي تم توفيرها.
+        كما تم تعطيل النسخ الاحتياطي السحابي في إعدادات التطبيق.
+      </p>
+
+      <h2>3. الصلاحيات المستخدمة</h2>
+      <ul>
+        <li><strong>الصور والوسائط:</strong> تُستخدم للعثور على الصور ومقاطع الفيديو والصوتيات والملفات المكررة التي تختار حذفها (بما في ذلك صلاحية الوسائط المحددة على Android 14+ وصلاحية التخزين على Android 12 والأقدم).</li>
+        <li><strong>الوصول إلى جميع الملفات (اختياري):</strong> يُستخدم لإجراء فحص أعمق للملفات غير المرغوب فيها وملفات APK والمجلدات الفارغة والملفات الكبيرة ووسائط واتساب. يمكنك استخدام التطبيق بدونه مع فحص محدود.</li>
+        <li><strong>الوصول إلى بيانات الاستخدام (اختياري):</strong> يُستخدم لعرض آخر وقت تم فيه استخدام كل تطبيق وحجم ذاكرة التخزين المؤقت (الكاش) لكل تطبيق. بدونه تعمل الشاشات بتفاصيل أقل.</li>
+        <li><strong>قراءة التطبيقات المثبتة:</strong> تُستخدم لعرض قائمة تطبيقاتك المثبتة حتى تتمكن من مراجعة أحجامها وإزالة التطبيقات التي لا تحتاجها. لا تغادر هذه القائمة جهازك أبداً.</li>
+        <li><strong>طلب إزالة التطبيقات:</strong> تُستخدم لفتح نافذة النظام لإلغاء التثبيت عندما تختار حذف أحد التطبيقات.</li>
+      </ul>
+
+      <h2>4. آلية الحذف</h2>
+      <p>
+        لا يحذف Fanoo إلا العناصر التي تحددها بنفسك. في إصدارات Android الحديثة، قد يطلب منك النظام
+        تأكيد الحذف. كما تتم إزالة أي تطبيق دائماً من خلال نافذة نظام Android الرسمية.
+      </p>
+
+      <h2>5. التواصل</h2>
+      <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية، يمكنك التواصل مع المطور عبر:</p>
+      <ul>
+        <li>تيليجرام: <a href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">t.me/mohamedabdelfattah4</a></li>
+        <li>قناة واتساب: <a href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y</a></li>
+        <li>الروابط: <a href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">linktr.ee/mohamedabdelfattah</a></li>
+      </ul>
+    </main>
+
+    <footer>
+      © 2026 Fanoo
+    </footer>
+  </div>
+
+  <script>
+    const btnEn = document.getElementById("btn-en");
+    const btnAr = document.getElementById("btn-ar");
+    const contentEn = document.getElementById("content-en");
+    const contentAr = document.getElementById("content-ar");
+
+    function setLanguage(lang) {
+      const isArabic = lang === "ar";
+      contentEn.classList.toggle("hidden", isArabic);
+      contentAr.classList.toggle("hidden", !isArabic);
+      btnEn.classList.toggle("active", !isArabic);
+      btnAr.classList.toggle("active", isArabic);
+      document.documentElement.lang = isArabic ? "ar" : "en";
+      document.documentElement.dir = isArabic ? "rtl" : "ltr";
+      document.title = isArabic ? "سياسة الخصوصية — Fanoo" : "Privacy Policy — Fanoo";
+    }
+
+    btnEn.addEventListener("click", () => setLanguage("en"));
+    btnAr.addEventListener("click", () => setLanguage("ar"));
+  </script>
+</body>
+</html>
